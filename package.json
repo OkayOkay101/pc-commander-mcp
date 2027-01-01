@@ -1,0 +1,16 @@
+{
+  "name": "pc-commander-mcp",
+  "version": "1.3.0",
+  "description": "Self-hosted Windows MCP server (34 tools) with OAuth 2.1 + PKCE, SSRF-hardened URL/doc tools, background job watcher, and Chrome CDP auto-ping.",
+  "type": "module",
+  "main": "server.mjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "change-password": "node change-password.mjs",
+    "test": "node test_self.mjs && node test_change_password.mjs && node test_t3_security_and_tools.mjs && node test_t3_v12_features.mjs && node test_jobs_watcher.mjs"
+  },
+  "license": "MIT"
+}

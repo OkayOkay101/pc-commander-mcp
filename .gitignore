@@ -1,0 +1,16 @@
+# Runtime state, credentials, and logs (NEVER commit)
+data/
+*.log
+*.pid
+*.bak
+*.tmp
+.env
+.env.*
+
+# Dependencies, coverage & OS/editor artifacts
+node_modules/
+coverage/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
